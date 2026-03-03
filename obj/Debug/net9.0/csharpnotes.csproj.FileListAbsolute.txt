@@ -1,0 +1,15 @@
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.AssemblyInfoInputs.cache
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.AssemblyInfo.cs
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.csproj.CoreCompileInputs.cache
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.sourcelink.json
+C:\Users\USER\Documents\csharpnotes\bin\Debug\net9.0\csharpnotes.exe
+C:\Users\USER\Documents\csharpnotes\bin\Debug\net9.0\csharpnotes.deps.json
+C:\Users\USER\Documents\csharpnotes\bin\Debug\net9.0\csharpnotes.runtimeconfig.json
+C:\Users\USER\Documents\csharpnotes\bin\Debug\net9.0\csharpnotes.dll
+C:\Users\USER\Documents\csharpnotes\bin\Debug\net9.0\csharpnotes.pdb
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.dll
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\refint\csharpnotes.dll
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.pdb
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\csharpnotes.genruntimeconfig.cache
+C:\Users\USER\Documents\csharpnotes\obj\Debug\net9.0\ref\csharpnotes.dll
